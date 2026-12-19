@@ -1,0 +1,21 @@
+name: Broadcast regression
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read source without keeping credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Run exhaustive checks and verify the figure
+        run: |
+          python3.12 -B -m unittest -v
+          python3.12 -B figure.py --check

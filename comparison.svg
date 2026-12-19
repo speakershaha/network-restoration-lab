@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 438" width="960" height="438" role="img" aria-labelledby="title desc">
+<title id="title">Single cable faults in a synthetic broadcast network</title>
+<desc id="desc">Two cheaper local detours share a relay. Their union costs 5, while full protection needs only 4. Right panel compares equal-service plans on protectable graphs.</desc>
+<rect width="960" height="438" rx="16" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" fill="#112e42" font-size="24" font-weight="700" text-anchor="start">A cheaper way to protect two broadcast links</text>
+<text x="28" y="62" fill="#486477" font-size="16" font-weight="400" text-anchor="start">Fixed station radii   /   One cable failure at a time   /   Synthetic graphs</text>
+<line x1="478" y1="85" x2="478" y2="386" stroke="#c7d6de" stroke-width="2"/>
+<text x="28" y="107" fill="#112e42" font-size="19" font-weight="700" text-anchor="start">Shared relay example</text>
+<text x="28" y="131" fill="#486477" font-size="15" font-weight="400" text-anchor="start">Link labels show spare cost. R is silent.</text>
+<line x1="65" y1="274" x2="237" y2="274" stroke="#112e42" stroke-width="5"/>
+<line x1="237" y1="274" x2="409" y2="274" stroke="#112e42" stroke-width="5"/>
+<line x1="65" y1="274" x2="237" y2="164" stroke="#00776c" stroke-width="5"/>
+<text x="130" y="207" fill="#00776c" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<line x1="237" y1="274" x2="237" y2="164" stroke="#ac4b21" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="251" y="224" fill="#ac4b21" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<line x1="409" y1="274" x2="237" y2="164" stroke="#00776c" stroke-width="5"/>
+<text x="334" y="207" fill="#00776c" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<path d="M65 274 Q237 374 409 274" stroke="#ac4b21" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<text x="237" y="345" fill="#ac4b21" font-size="17" font-weight="700" text-anchor="middle">7</text>
+<circle cx="65" cy="274" r="17" fill="#112e42"/>
+<text x="65" y="280" fill="white" font-size="16" font-weight="700" text-anchor="middle">A</text>
+<circle cx="237" cy="274" r="17" fill="#112e42"/>
+<text x="237" y="280" fill="white" font-size="16" font-weight="700" text-anchor="middle">B</text>
+<circle cx="409" cy="274" r="17" fill="#112e42"/>
+<text x="409" y="280" fill="white" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<circle cx="237" cy="164" r="17" fill="#00776c"/>
+<text x="237" y="170" fill="white" font-size="16" font-weight="700" text-anchor="middle">R</text>
+<text x="65" y="307" fill="#486477" font-size="14" font-weight="400" text-anchor="middle">source</text>
+<text x="28" y="377" fill="#00776c" font-size="18" font-weight="700" text-anchor="start">Local union  5     /     Joint optimum  4</text>
+<text x="506" y="107" fill="#112e42" font-size="19" font-weight="700" text-anchor="start">Extra cost for full protection</text>
+<text x="506" y="131" fill="#486477" font-size="15" font-weight="400" text-anchor="start">Only 35 of 48 graphs admit full protection.</text>
+<text x="506" y="166" fill="#112e42" font-size="16" font-weight="600" text-anchor="start">Local union</text>
+<text x="924" y="166" fill="#486477" font-size="18" font-weight="700" text-anchor="end">263</text>
+<rect x="506" y="175" width="418.00" height="12" rx="5" fill="#486477"/>
+<text x="506" y="221" fill="#112e42" font-size="16" font-weight="600" text-anchor="start">Reverse delete</text>
+<text x="924" y="221" fill="#406a93" font-size="18" font-weight="700" text-anchor="end">240</text>
+<rect x="506" y="230" width="381.44" height="12" rx="5" fill="#406a93"/>
+<text x="506" y="276" fill="#112e42" font-size="16" font-weight="600" text-anchor="start">Joint optimum</text>
+<text x="924" y="276" fill="#00776c" font-size="18" font-weight="700" text-anchor="end">226</text>
+<rect x="506" y="285" width="359.19" height="12" rx="5" fill="#00776c"/>
+<text x="506" y="338" fill="#486477" font-size="16" font-weight="400" text-anchor="start">Full coverage after a single cut</text>
+<text x="506" y="368" fill="#112e42" font-size="18" font-weight="700" text-anchor="start">One link  131/158    Multi-hop  144/158</text>
+<line x1="28" y1="391" x2="932" y2="391" stroke="#c7d6de" stroke-width="2"/>
+<text x="28" y="418" fill="#486477" font-size="15" font-weight="400" text-anchor="start">Seed 2027    •    43 cuts needed no repair    •    14 cuts could not be repaired with fixed radii</text>
+</g></svg>
