@@ -30,4 +30,4 @@ python -B figure.py --check
 
 预期 9 个测试通过。用 `python -B figure.py` 从结果重建[对照图](comparison.svg)。命令正常完成返回 0，测试失败或图过期返回 1，用法错返回 2。只在指定严格验收参数时，无解返回 3。
 
-[企业原题](https://atcoder.jp/contests/ahc020/tasks/ahc020_a?lang=en)只启发了广播场景。这里的断线实验没有官方分数或排名。Codex 生成并本机运行，项目本人尚未独立复验。没有自采数据、硬件测量或实网切换测试。[英文入口](README.md)说明算法、限制与来源。
+[企业原题](https://atcoder.jp/contests/ahc020/tasks/ahc020_a?lang=en)只启发了广播场景。这里的断线实验没有官方分数或排名。Codex 生成代码、场景、测试、图表和文档，并在本机运行检查。项目作者已独立复检。没有自采数据、硬件测量或实网切换测试。[英文入口](README.md)说明算法、限制与来源。

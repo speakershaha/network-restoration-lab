@@ -69,4 +69,4 @@ Normal cost sums squared radii and active cable weights. Repair cost counts only
 
 The broadcast setting was inspired by [ALGO ARTIS Programming Contest 2023, AHC020 A](https://atcoder.jp/contests/ahc020/tasks/ahc020_a?lang=en), credited to [terry_u16](https://atcoder.jp/posts/1047). The original task evaluates normal coverage and cost. Single-fault restoration, synthetic graphs and the comparisons here are separate experiments. No contest assets, judge code, submissions or scores are included.
 
-Codex generated the code, scenarios, tests, figure and documentation and ran the checks locally. The project owner has not independently verified them. No field data or hardware measurements were used. No license has been selected.
+Codex generated the code, scenarios, tests, figure and documentation and ran the checks locally. Independently reviewed and verified by the project author. No field data or hardware measurements were used. No license has been selected.
